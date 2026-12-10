@@ -20,13 +20,13 @@
   <text x="32" y="28" fill="#94a3b8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">languages (MOVIBALE + lumina-layer-studio)</text>
 
   <rect x="32" y="44" width="540" height="8" rx="4" fill="#ffffff"/>
-  <rect x="32.0" y="44" width="297.7" height="8" rx="2.5" fill="#2563eb"/>
-  <rect x="331.7" y="44" width="180.0" height="8" rx="2.5" fill="#059669"/>
-  <rect x="513.7" y="44" width="31.5" height="8" rx="2.5" fill="#7c3aed"/>
-  <rect x="547.2" y="44" width="9.9" height="8" rx="2.5" fill="#d97706"/>
-  <rect x="559.0" y="44" width="6.1" height="8" rx="2.5" fill="#0891b2"/>
+  <rect x="32.0" y="44" width="298.2" height="8" rx="2.5" fill="#2563eb"/>
+  <rect x="332.2" y="44" width="180.0" height="8" rx="2.5" fill="#059669"/>
+  <rect x="514.2" y="44" width="31.5" height="8" rx="2.5" fill="#7c3aed"/>
+  <rect x="547.7" y="44" width="9.9" height="8" rx="2.5" fill="#d97706"/>
+  <rect x="559.6" y="44" width="6.1" height="8" rx="2.5" fill="#0891b2"/>
   <circle cx="37" cy="74" r="4" fill="#2563eb"/>
-    <text x="46" y="78" fill="#0f172a" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">Python <tspan fill="#94a3b8">55.5%</tspan></text>
+    <text x="46" y="78" fill="#0f172a" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">Python <tspan fill="#94a3b8">55.6%</tspan></text>
   <circle cx="175" cy="74" r="4" fill="#059669"/>
     <text x="184" y="78" fill="#0f172a" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">TypeScript <tspan fill="#94a3b8">33.7%</tspan></text>
   <circle cx="313" cy="74" r="4" fill="#7c3aed"/>
@@ -36,6 +36,6 @@
 
   <line x1="600" y1="18" x2="600" y2="88" stroke="#e2e8f0"/>
   <text x="622" y="33" fill="#94a3b8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">last 52 weeks</text>
-  <text x="622" y="59" fill="#0f172a" font-size="22" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,827</text>
-  <text x="622" y="80" fill="#475569" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,526 commits · 268 PRs</text>
+  <text x="622" y="59" fill="#0f172a" font-size="22" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,833</text>
+  <text x="622" y="80" fill="#475569" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,530 commits · 270 PRs</text>
 </svg>
