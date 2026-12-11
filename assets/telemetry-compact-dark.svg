@@ -36,6 +36,6 @@
 
   <line x1="600" y1="18" x2="600" y2="88" stroke="#252e3d"/>
   <text x="622" y="33" fill="#596577" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">last 52 weeks</text>
-  <text x="622" y="59" fill="#f0f6fc" font-size="22" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,833</text>
-  <text x="622" y="80" fill="#94a3b8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,530 commits · 270 PRs</text>
+  <text x="622" y="59" fill="#f0f6fc" font-size="22" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,836</text>
+  <text x="622" y="80" fill="#94a3b8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">1,531 commits · 271 PRs</text>
 </svg>
