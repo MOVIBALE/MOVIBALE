@@ -2274,7 +2274,7 @@
         {
           "name": "Lumina-Layers",
           "description": "Full-color flat FDM printing with calibrated filament layer mixing. Reproduce image colors and tonal detail, fine-tune local recipes, and export slicer-ready 3MF files.",
-          "stargazerCount": 1313,
+          "stargazerCount": 1311,
           "forkCount": 174,
           "primaryLanguage": {
             "name": "Python"
