@@ -1,11 +1,11 @@
 {
   "user": {
     "contributionsCollection": {
-      "totalCommitContributions": 1557,
-      "totalPullRequestContributions": 299,
-      "totalRepositoryContributions": 10,
+      "totalCommitContributions": 1573,
+      "totalPullRequestContributions": 313,
+      "totalRepositoryContributions": 11,
       "contributionCalendar": {
-        "totalContributions": 1905,
+        "totalContributions": 1936,
         "weeks": [
           {
             "contributionDays": [
@@ -2046,6 +2046,11 @@
                 "contributionCount": 12,
                 "contributionLevel": "FIRST_QUARTILE",
                 "date": "2026-12-21"
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2026-12-22"
               }
             ]
           }
@@ -2053,7 +2058,7 @@
       }
     },
     "repositories": {
-      "totalCount": 7,
+      "totalCount": 8,
       "nodes": [
         {
           "name": "Batch-cutout",
@@ -2235,6 +2240,37 @@
           }
         },
         {
+          "name": "lumina-kernels",
+          "description": "Standalone AGPL-3.0-only C++20 and nanobind layered meshing and exact CIEDE2000 material search kernels",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "C++"
+          },
+          "languages": {
+            "edges": [
+              {
+                "size": 22264,
+                "node": {
+                  "name": "C++"
+                }
+              },
+              {
+                "size": 21304,
+                "node": {
+                  "name": "Python"
+                }
+              },
+              {
+                "size": 791,
+                "node": {
+                  "name": "CMake"
+                }
+              }
+            ]
+          }
+        },
+        {
           "name": "min",
           "description": null,
           "stargazerCount": 0,
@@ -2264,7 +2300,7 @@
         {
           "name": "Lumina-Layers",
           "description": "Full-color flat FDM printing with calibrated filament layer mixing. Reproduce image colors and tonal detail, fine-tune local recipes, and export slicer-ready 3MF files.",
-          "stargazerCount": 1322,
+          "stargazerCount": 1324,
           "forkCount": 174,
           "primaryLanguage": {
             "name": "Python"
@@ -2272,19 +2308,19 @@
           "languages": {
             "edges": [
               {
-                "size": 19929995,
+                "size": 20026185,
                 "node": {
                   "name": "Python"
                 }
               },
               {
-                "size": 11185059,
+                "size": 11331739,
                 "node": {
                   "name": "TypeScript"
                 }
               },
               {
-                "size": 754457,
+                "size": 769685,
                 "node": {
                   "name": "JavaScript"
                 }
